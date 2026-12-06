@@ -2,8 +2,8 @@ name: Jarvis daily report
 
 on:
   schedule:
-    - cron: "35 11 * * *"
-    - cron: "35 12 * * *"
+        - cron: "50 10 * * *"
+    - cron: "50 11 * * *"
   workflow_dispatch: {}
 
 jobs:
